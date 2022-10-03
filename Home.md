@@ -15,8 +15,6 @@ Première chose que l'utilisateur doit faire c'est se connecter au serveur, une 
 - Le procureur lui doit déjouer les théories de la défense et prouver que l'accusé est bel et bien coupable. Il pourra lui aussi accumuler des preuves pour contrer les théories de la défense.
 - Le juge quant à lui a un rôle d'arbitre, il va pouvoir accepter ou refuser des objections si un parti est trop insistant ou qu'il considère que la direction prise n'est pas bonne. Il va à la fin rendre le verdict et finir la partie. Le juge gagne si le verdict est le bon selon le scénario posé au préalable.
 
-## Installation
--...
 ## Crédits
 Membre du groupe :
 * Bruno Costa, [@bruno.costa](https://gitlab-etu.ing.he-arc.ch/bruno.costa).
