@@ -1,11 +1,13 @@
 # Arc Attorney
 ## Table des matières
-1. [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/isc/2021/projet-p2-java/arc-attorney/arc-attorney/-/wikis/1-Cahier-des-charges)
-2. [Spécification](https://gitlab-etu.ing.he-arc.ch/isc/2021/projet-p2-java/arc-attorney/arc-attorney/-/wikis/2-Sp%C3%A9cification)
-3. [Points chauds](https://gitlab-etu.ing.he-arc.ch/isc/2021/projet-p2-java/arc-attorney/arc-attorney/-/wikis/3-Points-chauds)
-4. [Conception](https://gitlab-etu.ing.he-arc.ch/isc/2021/projet-p2-java/arc-attorney/arc-attorney/-/wikis/4-Conception)
-5. [Convention et autres](https://gitlab-etu.ing.he-arc.ch/isc/2021/projet-p2-java/arc-attorney/arc-attorney/-/wikis/5-Conventions-et-autres)
-6. [Documentation](https://gitlab-etu.ing.he-arc.ch/isc/2021/projet-p2-java/arc-attorney/arc-attorney/-/wikis/6-Documentation)
+1. [Cahier des charges](https://github.com/Psemata/ArcAttorney/wiki/1.-Cahier-des-charges)
+2. [Spécification](https://github.com/Psemata/ArcAttorney/wiki/2.-Sp%C3%A9cification)
+3. [Points chauds](https://github.com/Psemata/ArcAttorney/wiki/3.-Points-chauds)
+4. [Conception](https://github.com/Psemata/ArcAttorney/wiki/4.-Conception)
+5. [Convention et autres](https://github.com/Psemata/ArcAttorney/wiki/5.-Conventions-et-autres)
+6. [Documentation](https://github.com/Psemata/ArcAttorney/wiki/6.-Documentation)
+7. [Documentation Utilisateur](https://github.com/Psemata/ArcAttorney/wiki/7.-Documentation-Utilisateur)
+8. [Documentation Développeur](https://github.com/Psemata/ArcAttorney/wiki/8.-Documentation-d%C3%A9veloppeur)
 
 ## Description du projet
 Première chose que l'utilisateur doit faire c'est se connecter au serveur, une fois connecté il doit choisir parmis 3 rôles : 
