@@ -18,7 +18,7 @@ Première chose que l'utilisateur doit faire c'est se connecter au serveur, une 
 - Le juge quant à lui a un rôle d'arbitre, il va pouvoir accepter ou refuser des objections si un parti est trop insistant ou qu'il considère que la direction prise n'est pas bonne. Il va à la fin rendre le verdict et finir la partie. Le juge gagne si le verdict est le bon selon le scénario posé au préalable.
 
 ## Crédits
-Membre du groupe :
+Membres du groupe :
 * Bruno Costa, [@Psemata](https://github.com/Psemata).
 * Diogo Lopes Da Silva, [@Ultrasic](https://github.com/Ultrasic).
 * Valentino Izzo, [@Tino3210](https://github.com/Tino3210).
